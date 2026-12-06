@@ -1,0 +1,47 @@
+{
+  "model_name": "Logistic Regression",
+  "model_version": "1.0.0",
+  "created_at_utc": "2026-12-06T08:56:10.783185+00:00",
+  "dataset": "Pima Indians Diabetes Database.csv",
+  "dataset_scope": "Public Pima Indians Diabetes CSV only; private research-paper data not included.",
+  "rows": 768,
+  "features": [
+    "Number of times pregnant",
+    "Plasma glucose concentration a 2 hours in an oral glucose tolerance test",
+    "Diastolic blood pressure (mm Hg)",
+    "Triceps skin fold thickness (mm)",
+    "2-Hour serum insulin (mu U/ml)",
+    "Body mass index (weight in kg/(height in m)^2)",
+    "Diabetes pedigree function",
+    "Age (years)"
+  ],
+  "target": "Class variable (0 or 1)",
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds_for_comparison": 5,
+  "selection_rule": "Highest mean cross-validation F1; ROC-AUC breaks ties.",
+  "smote": "Applied within each training fold by imbalanced-learn Pipeline; never applied to holdout test data.",
+  "invalid_zero_handling": "Zero values treated as missing for: ['Plasma glucose concentration a 2 hours in an oral glucose tolerance test', 'Diastolic blood pressure (mm Hg)', 'Triceps skin fold thickness (mm)', '2-Hour serum insulin (mu U/ml)', 'Body mass index (weight in kg/(height in m)^2)']",
+  "best_params": {
+    "classifier__C": 0.1
+  },
+  "best_tuning_cv_f1": 0.675575709938126,
+  "holdout_test_metrics": {
+    "accuracy": 0.7142857142857143,
+    "balanced_accuracy": 0.6990740740740741,
+    "precision": 0.5833333333333334,
+    "recall": 0.6481481481481481,
+    "f1": 0.6140350877192983,
+    "roc_auc": 0.8081481481481482
+  },
+  "test_rows": 154,
+  "software": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "imbalanced_learn": "0.14.2",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0"
+  }
+}
