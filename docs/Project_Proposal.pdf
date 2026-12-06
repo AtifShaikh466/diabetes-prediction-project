@@ -1,0 +1,352 @@
+%PDF-1.4
+%Codex
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R] /Count 13 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 352>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Project Title: Machine Learning-Based Diabetes Risk Prediction Prototype
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Team No: 15) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Guide Name: Preethi Baligar) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 154>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Team Members
+) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1693>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Domain and Problem Statement
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Domain and base paper Healthcare AI: machine learning for early prediction of chronic) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (disease \\(diabetes\\) Base paper: El-Sofany et al., "A Proposed Technique Using Machine) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Learning for the Prediction of Diabetes Disease through a Mobile App", Int. J.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (Intelligent Systems, 2024) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Problem addressed Diabetes is rising fast: IDF projects 642.8 million cases worldwide) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (and about 5.61 million in Saudi Arabia by 2030 Need an accurate early-detection model) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (and an easy tool for instant risk checks) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (Gaps in existing literature) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (1  Single-algorithm studies Most work tests one model; few compare many, so the best) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (approach is unclear.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (2  Class imbalance Diabetic cases are the minority; oversampling such as SMOTE needs) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (systematic evaluation.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (3  Few practical tools Self-diagnosis apps lack tested usability and adaptability across) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 227 Td (populations.) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1191>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Objectives
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (1) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Find the best classifier) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Train and compare classifiers on the public Pima dataset. Apply preprocessing and SMOTE) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (within training folds, then select a model using held-out metrics.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (2) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Deploy a prediction app) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (Build a prototype web app that accepts the eight Pima features and displays a model) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (prediction with a clear research-demo disclaimer. Add SHAP only after validating the) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (model.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Goal: demonstrate a reproducible ML workflow and an accessible prediction prototype;) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (this is not a diagnostic tool.) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 1032>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Data set
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (768 Pima Indians records, 268 diabetic \\(35%\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (8 Pima input features) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Age) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (Glucose) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Insulin) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Blood pressure) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (Pregnancies) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (Skin thickness) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (BMI) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Pedigree function) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (Target: Outcome \\(0 = no diabetes, 1 = diabetes\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (Scope for this project: public Pima CSV only. The papers private data is not included.) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 1915>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Methods
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (1) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Collect) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Use the 768-row Pima CSV available in this project) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (2) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Pre-process) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Treat invalid zero measurements as missing; impute and scale within training folds;) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (stratified 80/20 split) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (3) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (Balance) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (SMOTE inside training folds only; keep validation and test data untouched) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (4) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (Train and tune) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (Compare candidate classifiers; tune selected models with cross-validation) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 227 Td (5) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 210 Td (Evaluate) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 193 Td (Accuracy, precision, recall, F1 and ROC-AUC; consider SHAP after model selection) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 176 Td (10 classifiers compared) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 159 Td (No private dataset or domain-adaptation evaluation) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 142 Td (Logistic Regression) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 125 Td (Random Forest) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 108 Td (KNN) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 91 Td (Decision Tree) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 74 Td (Bagging) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 57 Td (AdaBoost) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 1209>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Required skills for project
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Machine learning) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Python, scikit-learn and classification models) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Data preparation) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (pandas and NumPy; imputation, scaling and SMOTE in training folds) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Evaluation and tuning) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Cross-validation, confusion matrix, precision, recall, F1 and ROC-AUC) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (Explainable AI) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (Optional SHAP interpretation after model selection) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (App development) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Prototype web interface using Streamlit) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (Model deployment) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (Save the model pipeline and metadata locally; document reproducible setup) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 1537>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Proposed Solution - Architecture
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Model training \\(offline\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Dataset Public Pima CSV, 8 predictors) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Pre-process Impute invalid zeros and scale within training folds; stratified 80/20) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (split; SMOTE on training folds) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Train and tune Compare candidate models; select using held-out metrics) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Save model Save model, preprocessing and versioned metrics) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (Prediction \\(online\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (User inputs Eight Pima measurements entered in a prototype web form) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (Prediction interface Local web demo passes validated inputs to the saved model) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Selected model Loads saved pipeline and returns class and probability) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (Result Show an experimental prediction with a not-for-diagnosis notice) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (Software: Python, pandas, scikit-learn, imbalanced-learn and Streamlit Hardware:) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (standard laptop or PC) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (8) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 718>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Reference results reported in the paper
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Combined Pima + private data \\(paper\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (83.1% Accuracy) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (0.76 F1 score) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (0.85 AUC) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Private dataset \\(paper\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (97.4% Accuracy) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (0.95 F1 score) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (0.87 AUC) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (9) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 1331>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Outcomes
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Model comparison) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Compare candidate classifiers on Pima using accuracy, precision, recall, F1 and ROC-AUC;) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (report the model selected from our run.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (Prediction prototype) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Prototype web app that accepts eight Pima features and displays an experimental) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (prediction with a research-demo disclaimer.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (Model interpretation) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (Add SHAP summary or local explanation only if compatible with the selected model and) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (completed in Phase 3.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Paper reference \\(not our result\\) Reported XGBoost + SMOTE result on combined data) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (83.1% Accuracy) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (0.76 F1 score) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (0.85 AUC) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (10) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 1395>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Current Progress
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (Completed in Phase 1) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Base paper selected and studied) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (Literature gaps and problem statement defined) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (Revised scope: public Pima dataset; method details to be finalized in Phase 2) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Initial architecture proposed; implementation choices to be confirmed) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Next steps \\(Phase 2\\)) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (1) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (Define features, correct invalid zeros, and build leakage-safe preprocessing) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (2) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (Compare candidate models and record metrics on held-out data) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (3) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (Save the selected pipeline and build a small web demo) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (4) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 227 Td (Add model explanation if feasible; document limitations and reproduce the run) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (11) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 1878>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+References
+) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 448 Td (H. El-Sofany, S. A. El-Seoud, O. H. Karam, Y. M. Abd El-Latif, and I. A. T. F.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 431 Td (Taj-Eddin, "A proposed technique using machine learning for the prediction of diabetes) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 414 Td (disease through a mobile app," Int. J. Intelligent Systems, vol. 2024, Art. ID 6688934,) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 397 Td (2024. doi:10.1155/2024/6688934 IDF Diabetes Atlas, 10th ed., International Diabetes) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 380 Td (Federation, Brussels, Belgium, 2021. M. K. Hasan, M. A. Alam, D. Das, E. Hossain, and M.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 363 Td (Hasan, "Diabetes prediction using ensembling of different machine learning classifiers,") Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 346 Td (IEEE Access, vol. 8, pp. 76516-76531, 2020. J. J. Khanam and S. Y. Foo, "A comparison of) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 329 Td (machine learning algorithms for diabetes prediction," ICT Express, vol. 7, no. 4, pp.) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 312 Td (432-439, 2021. L. Kopitar, P. Kocbek, L. Cilar, A. Sheikh, and G. Stiglic, "Early) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 295 Td (detection of type 2 diabetes mellitus using machine learning-based prediction models,") Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 278 Td (Scientific Reports, vol. 10, Art. ID 11981, 2020. I. Tasin, T. U. Nabil, S. Islam, and) Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 261 Td (R. Khan, "Diabetes prediction using machine learning and explainable AI techniques,") Tj ET
+BT /F1 13 Tf 0.12 0.16 0.21 rg 60 244 Td (Healthcare Technology Letters, vol. 10, pp. 1-10, 2023.) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (12) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 29 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 152>
+stream
+q 0.965 0.976 0.99 rg 0 0 960 540 re f Q
+BT /F1 26 Tf 0.10 0.23 0.39 rg 60 486 Td (
+Thank you
+) Tj ET
+BT /F1 10 Tf 0.35 0.4 0.48 rg 870 24 Td (13) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 30
+0000000000 65535 f 
+0000000016 00000 n 
+0000000065 00000 n 
+0000000204 00000 n 
+0000000331 00000 n 
+0000000732 00000 n 
+0000000859 00000 n 
+0000001062 00000 n 
+0000001189 00000 n 
+0000002932 00000 n 
+0000003060 00000 n 
+0000004302 00000 n 
+0000004431 00000 n 
+0000005514 00000 n 
+0000005643 00000 n 
+0000007609 00000 n 
+0000007738 00000 n 
+0000008998 00000 n 
+0000009127 00000 n 
+0000010715 00000 n 
+0000010844 00000 n 
+0000011612 00000 n 
+0000011741 00000 n 
+0000013123 00000 n 
+0000013252 00000 n 
+0000014698 00000 n 
+0000014827 00000 n 
+0000016756 00000 n 
+0000016885 00000 n 
+0000017087 00000 n 
+trailer << /Size 30 /Root 1 0 R >>
+startxref
+17185
+%%EOF
